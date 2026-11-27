@@ -1,0 +1,26 @@
+14.legacy-code/exercices/trip-service/README.md
+  s_1cd58c8c2e7a25::t_117526fe3993e8 1-227
+14.legacy-code/slides.md
+  s_1cd58c8c2e7a25::t_3fea9528fc2633 1-463
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "bf7bb14c66ab5ddd8551bd2dfb762e5fdfed9ac0",
+  "prompts": {},
+  "humans": {
+    "h_0a88d9aba8622a": {
+      "author": "Yoan Thirion <yoan.thirion@gmail.com>"
+    }
+  },
+  "sessions": {
+    "s_1cd58c8c2e7a25": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "2882e1e6-7e43-4856-9c9c-e53bbdda6983",
+        "model": "unknown"
+      },
+      "human_author": "Yoan Thirion <yoan.thirion@gmail.com>"
+    }
+  }
+}
