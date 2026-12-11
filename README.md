@@ -32,10 +32,10 @@ Chaque partie a son dossier, avec ses slides (`slides.md`), ses images (`img/`) 
 | `07.test-doubles`          | Test Doubles                 | [Mockito](07.test-doubles/exercices/mockito)                                                                                                                                                                    |
 | `08.clean-tests`           | Clean Tests                  | [Anti-patterns](08.clean-tests/exercices/anti-patterns)                                                                                                                                                         |
 | `09.integraton-tests`      | Tests d'intégration          | [Grades API](09.integraton-tests/exercices/grades-api)                                                                                                                                                          |
-| `10.front-end-tests`       | Tests front-end              | [React Tests](10.front-end-tests/exercices/react-tests)                                                                                                                                                         |
-| `11.tdd`                   | TDD Inside-Out               | [Bouchonnois](11.tdd/exercices/bouchonnois), [CodaBuzz](11.tdd/exercices/codabuzz), [Roman Numerals](11.tdd/exercices/roman-numerals), [Mars Rover](11.tdd/exercices/mars-rover)                                |
+| `10.front-end-tests`       | Tests front-end              | [React Tests](10.front-end-tests/exercices/react-tests), [Green Craft E2E](10.front-end-tests/exercices/green-craft-e2e)                                                                                                                                                         |
+| `11.tdd`                   | TDD Inside-Out               | [Bouchonnois](11.tdd/exercices/bouchonnois), [Stack Kata](11.tdd/exercices/stack), [CodaBuzz](11.tdd/exercices/codabuzz), [Power of Thor](https://www.codingame.com/training/easy/power-of-thor-episode-1), [Roman Numerals](11.tdd/exercices/roman-numerals), [Mars Rover](11.tdd/exercices/mars-rover)                                |
 | `12.linters-code-analysis` | Linters et analyse statique  | [Gift Registry](12.linters-code-analysis/exercices/gift-registry)                                                                                                                                               |
-| `13.fix-a-bug`             | Corriger un bug              | [Shopping Cart](13.fix-a-bug/exercices/shopping-cart)                                                                                                                                                           |
+| `13.fix-a-bug`             | Corriger un bug              | [Parking](13.fix-a-bug/exercices/parking), [Coda Social](13.fix-a-bug/exercices/post-composer)                                                                                                                                                           |
 | `14.legacy-code`           | Code legacy                  | [Trip Service](14.legacy-code/exercices/trip-service)                                                                                                                                                           |
 | `15.ci-cd`                 | CI / CD                      | [Pipeline Yahtzee](15.ci-cd/exercices/yatzee)                                                                                                                                                                   |
 | `16.green-crafting`        | Green crafting               | [Cinema API](16.green-crafting/exercices/cinema-api)                                                                                                                                                            |
@@ -64,3 +64,11 @@ npm run export
 Le déploiement sur GitHub Pages est fait par `.github/workflows/slides.yml` à chaque push sur `main`. L'URL du site (`SITE_URL`) et le dépôt des exercices (`VITE_REPO_URL`) y sont paramétrés : la base des slides est déduite de `SITE_URL`, et les encarts « Exercice » (composant `components/Exercise.vue`) pointent vers `VITE_REPO_URL`.
 
 En présentation : `→` / `Espace` pour avancer, `o` pour la vue d'ensemble, `p` pour le mode présentateur (notes et slide suivante).
+
+## Licence
+
+- **Contenu du cours** (slides, énoncés, solutions, évaluations) : [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.fr). Vous pouvez le réutiliser et l'adapter en citant l'auteur et en partageant vos modifications sous la même licence.
+- **Code** (exercices, tests, thème et composants Slidev) : [MIT](LICENSE).
+- Les contenus tiers (couvertures de livres, mèmes, captures, katas d'autres auteurs) restent la propriété de leurs auteurs.
+
+Détails dans [LICENSE](LICENSE).
