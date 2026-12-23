@@ -193,6 +193,33 @@ layout: center
 </div>
 
 ---
+
+<span class="kicker">Pratique concrète · en binôme</span>
+
+# Ship It : le jeu de la pyramide des tests
+
+<div class="cols cols--wide-right">
+<div>
+
+Des bugs traversent votre pipeline. Plus un bug est trouvé **tard**, plus il coûte **cher**.
+
+1. Répartissez vos **10 tests** : unitaires, intégration, E2E
+2. Cliquez sur **Ship It !** et observez les bugs
+3. Ajustez votre stratégie pour **réduire le coût**
+
+> Quelle répartition coûte le moins cher ? **Pourquoi ?**
+
+</div>
+<div>
+
+<a href="https://claude.ai/artifact/JPK7T9Sq5GyQJE4HDre5Ss" target="_blank"><img src="./img/ship-it.webp" alt="Ship It, le jeu de la pyramide des tests (ouvrir le jeu)" /></a>
+
+[Jouer à Ship It](https://claude.ai/artifact/JPK7T9Sq5GyQJE4HDre5Ss)
+
+</div>
+</div>
+
+---
 layout: center
 ---
 
